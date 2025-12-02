@@ -433,19 +433,19 @@ img {
   transition-delay: 2s;
 }
 .home-banner .leaf-1 {
-  left: -20px;
+  left: 20px;
   top: 20%;
 }
 .home-banner .leaf-2 {
   left: 40%;
-  top: -30px;
+  top: 11px;
 }
 .home-banner .leaf-3 {
-  right: -4px;
+  right: 20px;
   top: 20%;
 }
 .home-banner .leaf-4 {
-  left: 40%;
+  left: 44%;
   bottom: -20px;
 }
 .home-banner .leaf-5 {
